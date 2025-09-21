@@ -1,0 +1,71 @@
+{
+  "chapter": {
+    "id": "tm",
+    "title": "Traditional Medicine Module 2",
+    "definition": "WHO ICD-11 Traditional Medicine Module 2 - Disorders and Patterns"
+  },
+  "concepts": [
+    {
+      "id": "TM-5Y00",
+      "code": "TM-5Y00",
+      "title": "Traditional medicine patterns related to diabetes mellitus",
+      "definition": "Traditional medicine patterns and disorders related to diabetes mellitus",
+      "category": "Endocrine, nutritional or metabolic diseases patterns",
+      "synonyms": [
+        "Diabetes patterns",
+        "Metabolic disorder patterns"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TM-8B00",
+      "code": "TM-8B00",
+      "title": "Traditional medicine patterns related to nervous system disorders",
+      "definition": "Traditional medicine patterns affecting the nervous system",
+      "category": "Diseases of the nervous system patterns",
+      "synonyms": [
+        "Neurological patterns",
+        "Nervous system patterns"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TM-FB00",
+      "code": "TM-FB00",
+      "title": "Traditional medicine patterns related to musculoskeletal disorders",
+      "definition": "Traditional medicine patterns affecting musculoskeletal system",
+      "category": "Diseases of the musculoskeletal system patterns",
+      "synonyms": [
+        "Joint patterns",
+        "Bone and muscle patterns"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TM-DA00",
+      "code": "TM-DA00",
+      "title": "Traditional medicine patterns related to digestive disorders",
+      "definition": "Traditional medicine patterns affecting digestive system",
+      "category": "Diseases of the digestive system patterns",
+      "synonyms": [
+        "Gastrointestinal patterns",
+        "Digestive patterns"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "TM-BA00",
+      "code": "TM-BA00",
+      "title": "Traditional medicine patterns related to cardiovascular disorders",
+      "definition": "Traditional medicine patterns affecting cardiovascular system",
+      "category": "Diseases of the circulatory system patterns",
+      "synonyms": [
+        "Heart patterns",
+        "Circulation patterns"
+      ],
+      "status": "active"
+    }
+  ],
+  "last_updated": "2025-09-21T14:47:29.446589",
+  "source": "Mock Data for Development"
+}

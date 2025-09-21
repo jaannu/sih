@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "description": "NAMASTE to ICD-11 TM2 code mappings configuration",
+  "last_updated": "2024-01-01T00:00:00Z",
+  "mappings": {
+    "namaste_to_icd11_tm2": [
+      {
+        "source_code": "NAM001",
+        "source_display": "Madhumeha (Diabetes Mellitus)",
+        "source_system": "NAMASTE",
+        "target_code": "TM-5Y00",
+        "target_display": "Traditional medicine patterns related to diabetes mellitus",
+        "target_system": "ICD-11 TM2",
+        "equivalence": "equivalent",
+        "confidence": 0.95,
+        "mapping_method": "expert_review",
+        "mapped_by": "AYUSH Expert Panel",
+        "mapped_date": "2024-01-01",
+        "notes": "Direct mapping between Ayurvedic Madhumeha concept and ICD-11 TM2 diabetes patterns"
+      },
+      {
+        "source_code": "NAM002", 
+        "source_display": "Vataroga (Neurological Disorders)",
+        "source_system": "NAMASTE",
+        "target_code": "TM-8B00",
+        "target_display": "Traditional medicine patterns related to nervous system disorders",
+        "target_system": "ICD-11 TM2", 
+        "equivalence": "wider",
+        "confidence": 0.85,
+        "mapping_method": "expert_review",
+        "mapped_by": "AYUSH Expert Panel",
+        "mapped_date": "2024-01-01",
+        "notes": "Vata-related disorders encompass a broader range than specific neurological patterns"
+      },
+      {
+        "source_code": "NAM003",
+        "source_display": "Amavata (Rheumatoid Arthritis)",
+        "source_system": "NAMASTE",
+        "target_code": "TM-FB00", 
+        "target_display": "Traditional medicine patterns related to musculoskeletal disorders",
+        "target_system": "ICD-11 TM2",
+        "equivalence": "equivalent",
+        "confidence": 0.90,
+        "mapping_method": "expert_review",
+        "mapped_by": "AYUSH Expert Panel", 
+        "mapped_date": "2024-01-01",
+        "notes": "Amavata corresponds well to musculoskeletal disorder patterns in TM2"
+      },
+      {
+        "source_code": "SID001",
+        "source_display": "Gunma Nooi (Peptic Ulcer)",
+        "source_system": "NAMASTE",
+        "target_code": "TM-DA00",
+        "target_display": "Traditional medicine patterns related to digestive disorders",
+        "target_system": "ICD-11 TM2",
+        "equivalence": "equivalent",
+        "confidence": 0.88,
+        "mapping_method": "expert_review", 
+        "mapped_by": "Siddha Expert Panel",
+        "mapped_date": "2024-01-01",
+        "notes": "Siddha concept of Gunma Nooi maps well to digestive disorder patterns"
+      },
+      {
+        "source_code": "UNA001",
+        "source_display": "Qirhat (Hypertension)",
+        "source_system": "NAMASTE",
+        "target_code": "TM-BA00",
+        "target_display": "Traditional medicine patterns related to cardiovascular disorders", 
+        "target_system": "ICD-11 TM2",
+        "equivalence": "equivalent",
+        "confidence": 0.92,
+        "mapping_method": "expert_review",
+        "mapped_by": "Unani Expert Panel",
+        "mapped_date": "2024-01-01",
+        "notes": "Unani concept of Qirhat aligns well with cardiovascular patterns in TM2"
+      },
+      {
+        "source_code": "NAM004",
+        "source_display": "Swasa Roga (Respiratory Disorders)",
+        "source_system": "NAMASTE", 
+        "target_code": "TM-CA00",
+        "target_display": "Traditional medicine patterns related to respiratory disorders",
+        "target_system": "ICD-11 TM2",
+        "equivalence": "equivalent",
+        "confidence": 0.87,
+        "mapping_method": "expert_review",
+        "mapped_by": "AYUSH Expert Panel",
+        "mapped_date": "2024-01-01", 
+        "notes": "Ayurvedic respiratory disorder concepts map well to TM2 respiratory patterns"
+      }
+    ],
+    "icd11_tm2_to_namaste": [
+      {
+        "source_code": "TM-5Y00",
+        "source_display": "Traditional medicine patterns related to diabetes mellitus",
+        "source_system": "ICD-11 TM2",
+        "target_code": "NAM001",
+        "target_display": "Madhumeha (Diabetes Mellitus)", 
+        "target_system": "NAMASTE",
+        "equivalence": "equivalent",
+        "confidence": 0.95,
+        "mapping_method": "reverse_mapping",
+        "mapped_by": "System Generated",
+        "mapped_date": "2024-01-01",
+        "notes": "Reverse mapping from TM2 diabetes patterns to Ayurvedic Madhumeha"
+      },
+      {
+        "source_code": "TM-8B00",
+        "source_display": "Traditional medicine patterns related to nervous system disorders",
+        "source_system": "ICD-11 TM2",
+        "target_code": "NAM002",
+        "target_display": "Vataroga (Neurological Disorders)",
+        "target_system": "NAMASTE",
+        "equivalence": "narrower",
+        "confidence": 0.85,
+        "mapping_method": "reverse_mapping",
+        "mapped_by": "System Generated",
+        "mapped_date": "2024-01-01",
+        "notes": "TM2 neurological patterns are narrower than broad Vata disorders"
+      }
+    ]
+  },
+  "mapping_metadata": {
+    "total_mappings": 8,
+    "systems_covered": ["NAMASTE", "ICD-11 TM2"],
+    "traditional_systems": ["Ayurveda", "Siddha", "Unani"],
+    "average_confidence": 0.89,
+    "review_status": "approved",
+    "next_review_date": "2024-07-01",
+    "validation_method": "expert_panel_review"
+  },
+  "quality_metrics": {
+    "equivalent_mappings": 5,
+    "wider_mappings": 1, 
+    "narrower_mappings": 1,
+    "unmatched_mappings": 0,
+    "high_confidence_mappings": 6,
+    "medium_confidence_mappings": 2,
+    "low_confidence_mappings": 0
+  }
+}

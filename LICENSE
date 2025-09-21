@@ -1,0 +1,76 @@
+MIT License
+
+Copyright (c) 2024 NAMASTE + ICD-11 TM2 Integration Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Acknowledgments
+
+This project integrates with and acknowledges the following standards and organizations:
+
+### World Health Organization (WHO)
+- ICD-11 Traditional Medicine Module 2 (TM2)
+- WHO International Classification of Diseases
+- Copyright © World Health Organization. All rights reserved.
+
+### Government of India - Ministry of AYUSH  
+- NAMASTE (National AYUSH Morbidity & Standardized Terminologies Electronic)
+- Standardized terminologies for Ayurveda, Siddha, and Unani systems
+- Copyright © Government of India - Ministry of AYUSH
+
+### HL7 FHIR
+- Fast Healthcare Interoperability Resources (FHIR) R4 Specification
+- Copyright © HL7 International. All rights reserved.
+
+### India EHR Standards 2016
+- Electronic Health Record Standards for India
+- Ministry of Health and Family Welfare, Government of India
+- ABHA (Ayushman Bharat Health Account) Integration
+
+### ISO Standards
+- ISO 22600 - Health informatics: Privilege management and access control
+- International Organization for Standardization
+
+## Compliance Notice
+
+This software is designed to comply with:
+- India EHR Standards 2016
+- FHIR R4 Specification
+- ISO 22600 for audit and access control
+- OAuth 2.0 security standards
+- ABHA authentication requirements
+
+## Data Usage and Privacy
+
+This software processes medical terminology data. Users must ensure compliance with:
+- Local privacy laws and regulations
+- Healthcare data protection requirements  
+- Patient consent and data governance policies
+- Professional medical practice standards
+
+## Disclaimer
+
+This software is provided for educational, research, and development purposes. 
+Users are responsible for validating medical accuracy and ensuring appropriate 
+clinical oversight when used in healthcare settings.
+
+The terminology mappings and clinical decision support features should be 
+reviewed by qualified healthcare professionals before use in patient care.

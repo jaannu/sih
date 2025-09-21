@@ -1,0 +1,13 @@
+{
+  "resourceType": "AuditLog",
+  "version": "1.0",
+  "description": "NAMASTE + ICD-11 TM2 Service Audit Log",
+  "compliance": "ISO 22600",
+  "created": "2025-09-21T14:47:29.441587",
+  "system": {
+    "name": "NAMASTE + ICD-11 TM2 Terminology Service",
+    "version": "1.0.0",
+    "timezone": "Asia/Kolkata"
+  }
+}
+--- AUDIT EVENTS ---
